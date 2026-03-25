@@ -1,0 +1,13 @@
+{
+  "name": "reddit-data-toolkit",
+  "version": "1.0.0",
+  "description": "Extract Reddit posts, comments, and scores without API key",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js",
+    "test": "node scraper.js --subreddit programming --limit 5"
+  },
+  "keywords": ["reddit", "scraper", "data-extraction", "market-research", "sentiment-analysis", "api", "web-scraping"],
+  "author": "spinov001-art",
+  "license": "MIT"
+}
